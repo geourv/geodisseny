@@ -1,0 +1,175 @@
+{
+  "kind": "unaltraweb.practice-artifact-storage",
+  "schema_version": 3,
+  "consumer_repository": {
+    "remote": "origin",
+    "host": "github.com",
+    "repository": "geourv/geodisseny"
+  },
+  "publication": {
+    "kind": "gacontext.publication-policy",
+    "schema_version": 1,
+    "project_id": "geodisseny",
+    "default_target": "mega-private",
+    "targets": {
+      "mega-private": {
+        "driver": "s3",
+        "endpoint": "https://s3.eu-barcelona-1.megas4.com",
+        "region": "eu-barcelona-1",
+        "bucket": "geodisseny",
+        "prefix": "practiques/ca",
+        "visibility": "private",
+        "audiences": [
+          "private"
+        ],
+        "auth_ref": "geodisseny-s4-host"
+      }
+    }
+  },
+  "artifacts": {
+    "amc-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/avaluacio-multicriteri/mega-zip-only-v1/receipts/amc-student-packet.json",
+      "receipt_sha256": "7c88068d9800aaafef121de52d0f836d5c17a1aec601d464da3b18a9c6158516",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "amc-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/avaluacio-multicriteri/mega-zip-only-v1/receipts/amc-teacher-packet.json",
+      "receipt_sha256": "8b1b83eefda27c233b2d9d52428364566fc6ef2dcaa85bb9947ff46c4ceb6972",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "accessibilitat-raster-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/accessibilitat-raster/mega-zip-only-v1/receipts/accessibilitat-raster-student-packet.json",
+      "receipt_sha256": "acafc1b4ff859a4e5d4971a14e818eb038e7b2da55b01fb09cf52e79cc93f658",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "accessibilitat-raster-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/accessibilitat-raster/mega-zip-only-v1/receipts/accessibilitat-raster-teacher-packet.json",
+      "receipt_sha256": "1ea834872bdac2fe32f7566e135e397a1adf7b9a7d0eff0b193014f6f7182fa0",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "accessibilitat-temps-acces-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/accessibilitat-temps-acces/mega-zip-only-v1/receipts/accessibilitat-temps-acces-student-packet.json",
+      "receipt_sha256": "dd677e2f1e80dc19cb1eb0fba32c49ef6de3284c24f51ad8541270f9bee1b173",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "accessibilitat-temps-acces-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/accessibilitat-temps-acces/mega-zip-only-v1/receipts/accessibilitat-temps-acces-teacher-packet.json",
+      "receipt_sha256": "c22ca19b20fcb7279f39fadb8b38f854663c8c7623ab624f49dda1e02c862616",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "accessibilitat-xarxa-vectorial-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/accessibilitat-xarxa-vectorial/mega-zip-only-v1/receipts/accessibilitat-xarxa-vectorial-student-packet.json",
+      "receipt_sha256": "1277c7b113a73f3a6da369e15e2f9e823349743c18da4fb164be952789356c17",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "accessibilitat-xarxa-vectorial-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/accessibilitat-xarxa-vectorial/mega-zip-only-v1/receipts/accessibilitat-xarxa-vectorial-teacher-packet.json",
+      "receipt_sha256": "438985ad68d7fcabbc9e549e6f80a6c60c901e3cbe7483615c9e22118bee6a39",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "analisi-intervisibilitat-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/analisi-intervisibilitat/mega-zip-only-v1/receipts/analisi-intervisibilitat-student-packet.json",
+      "receipt_sha256": "3bb1f9a3965397463b9b525a9f99c56f9d02fed23f3401a78ebaddb909620cb6",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "analisi-intervisibilitat-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/analisi-intervisibilitat/mega-zip-only-v1/receipts/analisi-intervisibilitat-teacher-packet.json",
+      "receipt_sha256": "bace4b1c5f3697f817c2c713a43263d06e14a0a0b3a9a11c68bf2ed5d0b54455",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "autocorrelacio-constanti-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/autocorrelacio-constanti/mega-zip-only-v1/receipts/autocorrelacio-constanti-student-packet.json",
+      "receipt_sha256": "818eb69a70bc8e113b258a2bd9fd2cbda47bf8f43c34c08c84bd48b8bfc9afa6",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "autocorrelacio-constanti-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/autocorrelacio-constanti/mega-zip-only-v1/receipts/autocorrelacio-constanti-teacher-packet.json",
+      "receipt_sha256": "420ed53b5ffb0bfe0fa34aae3e8b6eaa8a9412673d19a4ead2531a676af678d1",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "estadistica-espacial-descriptiva-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/estadistica-espacial-descriptiva/mega-zip-only-v1/receipts/estadistica-espacial-descriptiva-student-packet.json",
+      "receipt_sha256": "a88d3f392f1af95660ac5f63574f8d10491f16e3600cbe3dd69150e502493be8",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "estadistica-espacial-descriptiva-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/estadistica-espacial-descriptiva/mega-zip-only-v1/receipts/estadistica-espacial-descriptiva-teacher-packet.json",
+      "receipt_sha256": "d226aabd2a41ccb4226a56a9dff085ac8cd7c0ba0e2924d80129be167aedb84c",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "interpolacio-temperatures-student-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/interpolacio-temperatures/mega-zip-only-v1/receipts/interpolacio-temperatures-student-packet.json",
+      "receipt_sha256": "df0c5c49ed3dec0181c378b55b5a15e710e3e38fd9b1da2d232fcbc6da459728",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    },
+    "interpolacio-temperatures-teacher-packet": {
+      "target": "mega-private",
+      "audience": "private",
+      "receipt": "sandbox/retained-handoffs/interpolacio-temperatures/mega-zip-only-v1/receipts/interpolacio-temperatures-teacher-packet.json",
+      "receipt_sha256": "fedaf0b504d3446ac6dd84c0cbc1aa4d27273b7cd6ca368d4957ad2b6cdbb351",
+      "format": "zip",
+      "storage_profile": "authenticated-private-v1",
+      "delivery_layout": "files-v1"
+    }
+  }
+}
