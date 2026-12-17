@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "language": "ca",
+  "criterion_counts": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "saaty_scale": [
+    "1/9",
+    "1/8",
+    "1/7",
+    "1/6",
+    "1/5",
+    "1/4",
+    "1/3",
+    "1/2",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "method": "principal right eigenvector, normalised power iteration",
+  "iterations": 200,
+  "residual_tolerance": 1e-09,
+  "cr_reference": 0.1,
+  "random_index": {
+    "3": 0.58,
+    "4": 0.9,
+    "5": 1.12,
+    "6": 1.24,
+    "7": 1.32,
+    "8": 1.41,
+    "9": 1.45
+  },
+  "reference": "Saaty, T. L. (1980). The Analytic Hierarchy Process. McGraw-Hill; RI convention stated explicitly.",
+  "teacher_cases": {},
+  "example": {
+    "kind": "constructed teaching example, not project or stakeholder preferences",
+    "labels": [
+      "Factor 1",
+      "Factor 2",
+      "Factor 3"
+    ],
+    "upper_triangle": [
+      "2",
+      "6",
+      "3"
+    ],
+    "expected_weights": [
+      0.6,
+      0.3,
+      0.1
+    ]
+  }
+}
